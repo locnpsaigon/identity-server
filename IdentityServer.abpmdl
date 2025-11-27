@@ -1,0 +1,112 @@
+{
+  "template": "app",
+  "imports": {
+    "Volo.Abp.LeptonXLiteTheme": {
+      "version": "4.3.6",
+      "isInstalled": true
+    },
+    "Volo.Abp.Account": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/27/2025 08:21:27 +00:00"
+    },
+    "Volo.Abp.OpenIddict": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/27/2025 08:21:27 +00:00"
+    },
+    "Volo.Abp.Identity": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/27/2025 08:21:27 +00:00"
+    },
+    "Volo.Abp.TenantManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/27/2025 08:21:27 +00:00"
+    },
+    "Volo.Abp.SettingManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/27/2025 08:21:27 +00:00"
+    },
+    "Volo.Abp.PermissionManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/27/2025 08:21:27 +00:00"
+    },
+    "Volo.Abp.FeatureManagement": {
+      "version": "9.3.6",
+      "isInstalled": true,
+      "creationTime": "11/27/2025 08:21:27 +00:00"
+    }
+  },
+  "folders": {
+    "items": {
+      "src": {},
+      "test": {}
+    }
+  },
+  "packages": {
+    "IdentityServer.Application": {
+      "path": "src/IdentityServer.Application/IdentityServer.Application.abppkg",
+      "folder": "src"
+    },
+    "IdentityServer.Application.Tests": {
+      "path": "test/IdentityServer.Application.Tests/IdentityServer.Application.Tests.abppkg",
+      "folder": "test"
+    },
+    "IdentityServer.Domain.Shared": {
+      "path": "src/IdentityServer.Domain.Shared/IdentityServer.Domain.Shared.abppkg",
+      "folder": "src"
+    },
+    "IdentityServer.Application.Contracts": {
+      "path": "src/IdentityServer.Application.Contracts/IdentityServer.Application.Contracts.abppkg",
+      "folder": "src"
+    },
+    "IdentityServer.HttpApi": {
+      "path": "src/IdentityServer.HttpApi/IdentityServer.HttpApi.abppkg",
+      "folder": "src"
+    },
+    "IdentityServer.HttpApi.Client": {
+      "path": "src/IdentityServer.HttpApi.Client/IdentityServer.HttpApi.Client.abppkg",
+      "folder": "src"
+    },
+    "IdentityServer.Web": {
+      "path": "src/IdentityServer.Web/IdentityServer.Web.abppkg",
+      "folder": "src"
+    },
+    "IdentityServer.Web.Tests": {
+      "path": "test/IdentityServer.Web.Tests/IdentityServer.Web.Tests.abppkg",
+      "folder": "test"
+    },
+    "IdentityServer.EntityFrameworkCore.Tests": {
+      "path": "test/IdentityServer.EntityFrameworkCore.Tests/IdentityServer.EntityFrameworkCore.Tests.abppkg",
+      "folder": "test"
+    },
+    "IdentityServer.EntityFrameworkCore": {
+      "path": "src/IdentityServer.EntityFrameworkCore/IdentityServer.EntityFrameworkCore.abppkg",
+      "folder": "src"
+    },
+    "IdentityServer.TestBase": {
+      "path": "test/IdentityServer.TestBase/IdentityServer.TestBase.abppkg",
+      "folder": "test"
+    },
+    "IdentityServer.Domain.Tests": {
+      "path": "test/IdentityServer.Domain.Tests/IdentityServer.Domain.Tests.abppkg",
+      "folder": "test"
+    },
+    "IdentityServer.HttpApi.Client.ConsoleTestApp": {
+      "path": "test/IdentityServer.HttpApi.Client.ConsoleTestApp/IdentityServer.HttpApi.Client.ConsoleTestApp.abppkg",
+      "folder": "test"
+    },
+    "IdentityServer.DbMigrator": {
+      "path": "src/IdentityServer.DbMigrator/IdentityServer.DbMigrator.abppkg",
+      "folder": "src"
+    },
+    "IdentityServer.Domain": {
+      "path": "src/IdentityServer.Domain/IdentityServer.Domain.abppkg",
+      "folder": "src"
+    }
+  }
+}
